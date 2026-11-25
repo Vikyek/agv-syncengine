@@ -2,7 +2,7 @@
 
 **AGV-SyncEngine** is a lightweight, self-contained template framework and knowledge engine for managing multi-device AI agent configurations, rule enforcement, token optimizations, rule poisoning defense, and automated cross-machine synchronization.
 
-Derived from `agv-syncvault`, `agv-syncengine` comes scrubbed of personal user data and pre-packaged with the **Standard Dev Pack** baseline rules for AI coding assistants (Antigravity, Gemini, Claude, Cursor, Aider).
+`agv-syncengine` comes pre-packaged with the **Standard Dev Pack** baseline rules for AI coding assistants (Antigravity, Gemini, Claude, Cursor, Aider).
 
 ---
 
