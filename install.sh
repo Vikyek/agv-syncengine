@@ -28,6 +28,8 @@ echo "📦 Copying engine files to '${TARGET_DIR}'..."
 cp -rn "${SCRIPT_DIR}"/scripts "${TARGET_DIR}/" 2>/dev/null || cp -r "${SCRIPT_DIR}"/scripts "${TARGET_DIR}/"
 cp -rn "${SCRIPT_DIR}"/knowledge "${TARGET_DIR}/" 2>/dev/null || cp -r "${SCRIPT_DIR}"/knowledge "${TARGET_DIR}/"
 cp -rn "${SCRIPT_DIR}"/hooks "${TARGET_DIR}/" 2>/dev/null || cp -r "${SCRIPT_DIR}"/hooks "${TARGET_DIR}/"
+cp -rn "${SCRIPT_DIR}"/templates "${TARGET_DIR}/" 2>/dev/null || cp -r "${SCRIPT_DIR}"/templates "${TARGET_DIR}/"
+cp -n "${SCRIPT_DIR}"/.gitignore "${TARGET_DIR}/" 2>/dev/null || true
 cp -n "${SCRIPT_DIR}"/hooks.json "${TARGET_DIR}/" 2>/dev/null || true
 cp -n "${SCRIPT_DIR}"/sync_config_vault.sh "${TARGET_DIR}/" 2>/dev/null || true
 cp -n "${SCRIPT_DIR}"/init_vault_sync.sh "${TARGET_DIR}/" 2>/dev/null || true

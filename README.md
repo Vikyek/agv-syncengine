@@ -32,12 +32,15 @@ cd agv-syncengine
 ./install.sh
 ```
 
+> **Note on `projectmem`:** Initialize per-repo `projectmem` only inside individual project repositories (`~/Projects/<repo>/`), **not** inside the config vault (`~/.gemini/config/`) or `~/`. For multi-host project repositories using `projectmem`, append `templates/projectmem-gitattributes.txt` (`.projectmem/events.jsonl merge=union`) to the repository's `.gitattributes`.
+
 ---
 
 ## 📁 Repository Structure
 
 ```
 agv-syncengine/
+├── .gitignore            # Vault exclusion defaults (secrets, caches, /.projectmem/)
 ├── GEMINI.md             # Standard Dev Pack universal agent rules template
 ├── AGENTS.md             # Baseline agent instructions manifest
 ├── install.sh            # Automated installer & vault bootstrapper
@@ -48,6 +51,8 @@ agv-syncengine/
 │   └── pre-commit.sh     # Git pre-commit rule scanner validation
 ├── knowledge/
 │   └── .gitkeep          # Categorized knowledge/*.md bases (populated in private vault)
+├── templates/
+│   └── projectmem-gitattributes.txt  # Merge driver snippet for multi-host repo .gitattributes
 ├── scripts/
 │   ├── categorize_rules.py       # Splits monolithic GEMINI.md into knowledge/*.md
 │   ├── kb_router.py              # SQLite FTS5 + host/workspace PreInvocation router

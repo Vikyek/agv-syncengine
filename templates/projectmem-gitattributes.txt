@@ -1,0 +1,2 @@
+# projectmem: multi-host event log merge driver (append to repo .gitattributes)
+.projectmem/events.jsonl merge=union
