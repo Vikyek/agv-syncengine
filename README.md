@@ -36,6 +36,28 @@ cd agv-syncengine
 
 ---
 
+## Manual Installation
+
+To set up `~/.gemini/config` manually without `install.sh`:
+
+```bash
+# 1. Clone and copy engine files into the vault directory
+git clone https://github.com/Vikyek/agv-syncengine.git
+cd agv-syncengine
+mkdir -p ~/.gemini/config
+cp -r scripts knowledge hooks templates .gitignore hooks.json \
+  sync_config_vault.sh init_vault_sync.sh GEMINI.md AGENTS.md ~/.gemini/config/
+
+# 2. Mark scripts and hooks executable
+chmod +x ~/.gemini/config/*.sh ~/.gemini/config/hooks/*.sh ~/.gemini/config/scripts/*.py
+
+# 3. Initialize private GitHub vault sync
+cd ~/.gemini/config
+./init_vault_sync.sh
+```
+
+---
+
 ## 📁 Repository Structure
 
 ```
